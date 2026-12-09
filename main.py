@@ -1,4 +1,7 @@
-import webview as w
+from flask import Flask
+app = Flask(__name__)
 
-w.create_window('Hello world', 'index.html')
-w.start()
+@app.route("/")
+def hello_world():
+    return "index.html"
+
