@@ -45,12 +45,22 @@
     <h1> Welcome to Creatountry</h1>
     <p> A custom country creator created by CubeDev</p>
     <div class="b"> 
-        <button> Login</button>
-        <button> Sign Up</button>
+        <button id="2"> Login</button>
+        <button id="button1"> Sign Up</button>
     </div>
 </body>
 
 <script> 
+    var button_sign = document.getElementById("button1");
+    var button_login = document.getElementById("2");
+
+    button_sign.addEventListener("click", function() {
+       window.location.replace("http://127.0.0.1:5000/sign");
+    })
+
+    button_login.addEventListener("click", function() {
+        window.location.replace("http://127.0.0.1:5000/login")
+    })
 
 
 
